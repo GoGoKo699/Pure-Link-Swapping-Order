@@ -1,0 +1,8 @@
+# Closing a pure-link chain from both ends
+
+- README.md gives the question, resource model and headline result.
+- science/result.md defines the task and the claim. Two inward sweeps followed by a central swap reach order cⁿ. Even general finite-round local operations and classical communication cannot exceed cⁿ. Every trial counts. In the restricted sweep each relay retires after its measurement, and the endpoint filter comes last.
+- science/sweep.md develops the remaining proof. Why every adaptive sweep loses a square-root factor.
+- learning/README.md links the source bridge and the 30 milestones.
+- references/README.md identifies earlier results and their relation to this work.
+- verification/README.md explains the finite checks. Run python3 verification/check.py from the repository root.
